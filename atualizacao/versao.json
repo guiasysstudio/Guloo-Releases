@@ -1,0 +1,7 @@
+{
+  "versao": "1.0.0",
+  "somas": {
+    "guloo-agente-windows.exe": "085dd91568cc9e55b2e440096edd08c97238494a76120319e3dd2e4fdd560708",
+    "guloo-agente-linux": "017415d3206145732ac821b8bd5096e303687e1b399d097a3b9a22b8bfeebb91"
+  }
+}
